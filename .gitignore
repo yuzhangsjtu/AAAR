@@ -12,3 +12,6 @@ docs/
 
 # Reviewer 产物(临时,不跟踪)
 REVIEW-ch*.md
+
+# R
+.Rhistory
